@@ -24,7 +24,7 @@ if (flutterVersionName == null) {
 
 android {
     namespace = "ai.dory2.dory2_mobile"
-    compileSdk = 35
+    compileSdk = 36
     ndkVersion = "27.2.12479018"
 
     compileOptions {

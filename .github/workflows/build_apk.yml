@@ -27,7 +27,7 @@ jobs:
           SDKMANAGER=$(find "$SDK_DIR/cmdline-tools" -type f -name "sdkmanager" | sort -V | tail -n 1)
           echo "$(dirname "$SDKMANAGER")" >> "$GITHUB_PATH"
           yes | "$SDKMANAGER" --licenses > /dev/null || true
-          "$SDKMANAGER" "platform-tools" "ndk;27.2.12479018" "cmake;3.22.1" "platforms;android-35" "build-tools;35.0.0"
+          "$SDKMANAGER" "platform-tools" "ndk;27.2.12479018" "cmake;3.22.1" "platforms;android-35" "platforms;android-36" "build-tools;35.0.0"
 
       - name: Set up Flutter (stable)
         uses: subosito/flutter-action@v2

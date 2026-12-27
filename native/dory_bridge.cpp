@@ -158,7 +158,7 @@ DORY_API int dory_init(const char* model_path, int num_loops, int n_threads, int
     kv_overrides[2].key[0] = '\0';
 
     llama_model_params model_params = llama_model_default_params();
-    model_params.use_mmap = false; // Prevent flash storage thrashing during looped passes
+    model_params.load_mode = LLAMA_LOAD_MODE_NONE; // Equivalent to use_mmap = false; prevents flash storage thrashing during looped passes
     model_params.n_gpu_layers = 0; // CPU-only execution on Dimensity 7025-Ultra
     model_params.kv_overrides = kv_overrides;
 

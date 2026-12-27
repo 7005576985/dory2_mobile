@@ -58,7 +58,7 @@ jobs:
           CMAKE_BIN: ${{ env.ANDROID_SDK_ROOT }}/cmake/3.22.1/bin/cmake
         run: |
           "$CMAKE_BIN" -S native -B build-android-arm64 \
-            -DCMAKE_TOOLCHAIN_FILE="$ANDROID_NDK_HOME/build/cmake/android.cmake" \
+            -DCMAKE_TOOLCHAIN_FILE="$ANDROID_NDK_HOME/build/cmake/android.toolchain.cmake" \
             -DANDROID_ABI=arm64-v8a \
             -DANDROID_PLATFORM=android-28 \
             -DANDROID_STL=c++_shared \
